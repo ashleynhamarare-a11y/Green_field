@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Greenview Golf Club - Premier golf experience with championship course, fine dining, and world-class amenities.">
+    <title>Greenview Golf Club | Championship Course & Country Club</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">&#9971;</span>
+                <span class="logo-text">Greenview</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#course" class="nav-link">The Course</a></li>
+                <li><a href="#membership" class="nav-link">Membership</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Book a Tee Time</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-image">
+            <img src="images/hero-aerial.jpg" alt="Aerial view of Greenview Golf Club championship course" loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Where Precision<br>Meets Nature</h1>
+            <p class="hero-subtitle">Experience championship golf on our meticulously maintained 18-hole course, nestled in the heart of rolling green landscapes.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Book a Tee Time</a>
+                <a href="#membership" class="btn btn-outline">Explore Membership</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About / Welcome -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-label">Welcome to Greenview</span>
+                    <h2 class="section-title">A Tradition of Excellence Since 1987</h2>
+                    <p>Greenview Golf Club has been the region's premier destination for golf enthusiasts and social members alike. Our championship course, designed to challenge and inspire, winds through pristine woodlands and across gently rolling fairways.</p>
+                    <p>Whether you're a seasoned pro or just beginning your golf journey, our club offers an unmatched experience with professional instruction, state-of-the-art practice facilities, and a warm, welcoming community.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">18</span>
+                            <span class="stat-label">Championship Holes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">7,200</span>
+                            <span class="stat-label">Yards from Tips</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">72</span>
+                            <span class="stat-label">Par Course</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/club-bag.jpg" alt="Professional golf clubs at Greenview" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Features -->
+    <section class="features" id="course">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">The Course</span>
+                <h2 class="section-title">Designed for Every Golfer</h2>
+                <p class="section-desc">From challenging bunkers to immaculate greens, every hole tells a story.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-img">
+                        <img src="images/bunker.jpg" alt="Strategic sand bunkers" loading="lazy">
+                    </div>
+                    <div class="feature-content">
+                        <h3>Strategic Bunkers</h3>
+                        <p>Our meticulously maintained bunkers challenge your short game and reward creative shot-making.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-img">
+                        <img src="images/putting.jpg" alt="Championship greens" loading="lazy">
+                    </div>
+                    <div class="feature-content">
+                        <h3>Championship Greens</h3>
+                        <p>Fast, true-rolling bentgrass greens that test your putting skills and course management.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-img">
+                        <img src="images/walking-cart.jpg" alt="Scenic fairways" loading="lazy">
+                    </div>
+                    <div class="feature-content">
+                        <h3>Scenic Fairways</h3>
+                        <p>Tree-lined corridors and strategic doglegs make every round both beautiful and challenging.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax CTA -->
+    <section class="parallax-cta">
+        <div class="parallax-bg">
+            <img src="images/swing-follow.jpg" alt="Golfer perfect swing" loading="lazy">
+        </div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content">
+            <h2>Perfect Your Swing</h2>
+            <p>Our PGA-certified instructors use the latest technology to help you play your best golf.</p>
+            <a href="#contact" class="btn btn-primary">Book a Lesson</a>
+        </div>
+    </section>
+
+    <!-- Membership / Amenities -->
+    <section class="membership" id="membership">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Membership</span>
+                <h2 class="section-title">More Than Just Golf</h2>
+                <p class="section-desc">Join a community that shares your passion for the game and the lifestyle.</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <div class="amenity-img">
+                        <img src="images/clubhouse-dining.jpg" alt="Fine dining at the clubhouse" loading="lazy">
+                    </div>
+                    <div class="amenity-info">
+                        <h3>Fine Dining</h3>
+                        <p>From casual post-round fare to elegant evening dining, our culinary team delivers exceptional experiences.</p>
+                    </div>
+                </div>
+                <div class="amenity-item reverse">
+                    <div class="amenity-info">
+                        <h3>Pro Shop</h3>
+                        <p>Fully stocked with the latest equipment, apparel, and accessories. Custom fitting and professional advice available.</p>
+                    </div>
+                    <div class="amenity-img">
+                        <img src="images/hands-club.jpg" alt="Premium equipment and fitting" loading="lazy">
+                    </div>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-img">
+                        <img src="images/club-ball.jpg" alt="Driving range and practice facilities" loading="lazy">
+                    </div>
+                    <div class="amenity-info">
+                        <h3>Practice Facilities</h3>
+                        <p>Full driving range, short game area, and putting green to sharpen every aspect of your game.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">Moments at Greenview</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="images/golfer-1.jpg" alt="Member enjoying a round" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/golfer-2.jpg" alt="Tee shot on a sunny day" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/golfer-3.jpg" alt="Approach shot to the green" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/wedge-ball.jpg" alt="Close-up wedge shot" loading="lazy">
+                </div>
+                <div class="gallery-item wide">
+                    <img src="images/hero-aerial.jpg" alt="Course overview" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Visit Us</span>
+                    <h2 class="section-title">Book Your Experience</h2>
+                    <p>Ready to play? Contact us to book a tee time, schedule a lesson, or learn more about membership opportunities.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Address</strong>
+                            <span>1248 Fairway Drive, Greenview Valley</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone</strong>
+                            <span>(555) 234-5678</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Email</strong>
+                            <span>info@greenviewgolf.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Hours</strong>
+                            <span>Daily: 6:00 AM – 8:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">I'm Interested In</label>
+                            <select id="interest" name="interest">
+                                <option value="tee-time">Booking a Tee Time</option>
+                                <option value="lesson">Golf Lessons</option>
+                                <option value="membership">Membership Information</option>
+                                <option value="event">Hosting an Event</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">&#9971;</span>
+                        <span class="logo-text">Greenview</span>
+                    </a>
+                    <p>Premier championship golf and country club experience since 1987.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#course">The Course</a></li>
+                        <li><a href="#membership">Membership</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Tee Times</a></li>
+                        <li><a href="#">Golf Lessons</a></li>
+                        <li><a href="#">Pro Shop</a></li>
+                        <li><a href="#">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">i</a>
+                        <a href="#" aria-label="Twitter">t</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Greenview Golf Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
